@@ -1,0 +1,4 @@
+Descripción de los datos:
+- Dataset simulado basado en estaciones de transporte masivo.
+- Columnas: pasajeros promedio, pasajeros en hora pico, frecuencia, congestión y coordenadas.
+- Dataset usado para clustering con KMeans y Agglomerative.
